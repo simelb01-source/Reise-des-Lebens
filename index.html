@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Die Strasse des Lebens | Charly</title>
+
   <style>
     body {
       margin: 0;
@@ -19,6 +21,11 @@
       margin-bottom: 10px;
     }
 
+    h2 {
+      font-size: 22px;
+      margin-bottom: 30px;
+    }
+
     .container {
       max-width: 900px;
       margin: auto;
@@ -27,13 +34,17 @@
     video {
       width: 100%;
       border-radius: 12px;
-      margin-top: 25px;
+      margin-top: 20px;
       box-shadow: 0 5px 25px rgba(0,0,0,0.4);
     }
 
     p {
       line-height: 1.7;
       font-size: 18px;
+    }
+
+    .beschreibung {
+      margin-top: 25px;
     }
 
     footer {
@@ -43,36 +54,51 @@
     }
   </style>
 </head>
+
 <body>
 
-<div class="container">
+  <div class="container">
 
-  <h1>🎬 Die Strasse des Lebens</h1>
-  <h2>Ein KI-Kurzfilm von Charly</h2>
+    <h1>🎬 Die Strasse des Lebens</h1>
 
-  <video controls playsinline>
-    <source src="Reise%20Des%20Lebens%2001%2030Sek%20011.mp4"
-            type="video/mp4">
-    Dein Browser unterstützt keine Videowiedergabe.
-  </video>
+    <h2>Ein KI-Kurzfilm von Charly</h2>
 
-  <p>
-    Das Leben ist wie eine lange Strasse.
-    Manchmal führt sie geradeaus, manchmal durch Kurven.
-    Wir begegnen Menschen, sammeln Erinnerungen
-    und entdecken immer wieder neue Wege.
-  </p>
+    <!-- Videoplayer: 40-Sekunden-Version -->
 
-  <p>
-    Ein persönliches Filmprojekt, entstanden im Dezember 2026.
-    Weitere Szenen folgen.
-  </p>
+    <video controls playsinline preload="metadata">
+      <source
+        src="Reise%20Des%20Lebens%2001%2040Sek%2001.mp4"
+        type="video/mp4">
 
-  <footer>
-    © 2026 Charly | Die Strasse des Lebens
-  </footer>
+      Dein Browser unterstützt leider keine Videowiedergabe.
+    </video>
 
-</div>
+    <div class="beschreibung">
+
+      <p>
+        Das Leben ist wie eine lange Strasse.
+        Manchmal führt sie geradeaus, manchmal durch Kurven.
+        Wir begegnen Menschen, sammeln Erinnerungen
+        und entdecken immer wieder neue Wege.
+      </p>
+
+      <p>
+        Ein persönliches Filmprojekt,
+        entstanden im Dezember 2026.
+      </p>
+
+      <p>
+        🎥 Aktuelle Filmlänge: 40 Sekunden<br>
+        Weitere Szenen folgen.
+      </p>
+
+    </div>
+
+    <footer>
+      © 2026 Charly | Die Strasse des Lebens
+    </footer>
+
+  </div>
 
 </body>
 </html>
